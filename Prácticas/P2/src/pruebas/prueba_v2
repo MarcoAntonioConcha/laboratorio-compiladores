@@ -1,0 +1,19 @@
+int x, y, z;
+float resultado;
+
+x = 10;
+y = 3;
+z = 0;
+
+for (z = 0; z < x; z = z + 1;) {
+    y = y * 2;
+}
+
+resultado = (x + y) * z / 4;
+
+if (resultado > 100) {
+    x = x - 1;
+    if (x != 0) {
+        y = y + x;
+    }
+}

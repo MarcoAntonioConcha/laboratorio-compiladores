@@ -1,0 +1,17 @@
+int i, max;
+float promedio;
+bool activo;
+
+i = 0;
+max = 100;
+activo = true;
+
+while (i < max) {
+    i = i + 1;
+}
+
+if (activo == true) {
+    promedio = 3.14 * 2;
+} else {
+    promedio = 0;
+}
